@@ -28,14 +28,14 @@
   - Lee, T., & Jeon, B. H. (2025). Dynamics of Industry-Region Fit: A Simulation-Based Analysis of How Entrepreneurial Ecosystems Influence Startup Performance. Korean Journal of Entrepreneurship, 20(3), 61-101 (in Korean).
   - Lee, T., Kim, H. T., & Kim, Y. K. (2015). An Analysis of Entrepreneurship Programs at U.S. Colleges and Universities. Asia-Pacific Journal of Business Venturing and Entrepreneurship, 10(1), 175-185.
   - Kim, H. T., Lee, C. Y., & Lee, T. (2015). The Start-up of Cultural Content Based on Platforms. Journal of Multi-Cultural Contents Studies, 19, 25-48.
-- Minor revision submitted at Industry and Innovation: "Is There an Institutional Safety Net? Government Innovation Programmes, Industry-Region Fit, and Startup Development in Five U.S. Ecosystems"
+- Revise and resubmit (second round) at Industry and Innovation: "Is There an Institutional Safety Net? Government Innovation Programmes, Industry-Region Fit, and Startup Development in Five U.S. Ecosystems"
 - Under review at Business Ethics, the Environment & Responsibility: a manuscript on the ethics of venture founders
 - Research summary (PDF): https://taehyundreamer.github.io/Taehyun_Lee_IRF_Research_Summary.pdf
 - Author of 3 books on innovation and entrepreneurship (Chung-Ang University Press, 2015)
 
 ## Experience
 - Adjunct Professor, School of Business and Information Sciences, Felician University, New Jersey (11/2026-present): teaches Introduction to Data Analytics
-- Product Marketing Manager, APAC Regional Direct Store, Microsoft (07/2022-01/2024): Korea market, hardware marketing, joint campaigns with Gmarket, market analysis reports
+- Product Marketing Manager, APAC Regional Digital Store, Microsoft (07/2022-01/2024): Korea market, hardware marketing, joint campaigns with Gmarket, market analysis reports
 - Adjunct Professor, Center for Entrepreneurship Education, Dongguk University (09/2019-08/2024): startup capstone courses, investor feedback at final pitches
 - Partner, Perpetiel Capital Partners, Seoul and New York (09/2011-07/2022): venture investments in AI, media and digital technology companies; evaluated 200+ companies
 - Visiting Professor, Convergence Software Institute, Dongguk University (02/2017-01/2018)
